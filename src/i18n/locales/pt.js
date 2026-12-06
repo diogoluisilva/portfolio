@@ -47,7 +47,12 @@ export default {
   skills: {
     title: 'Competências',
     main: 'Principais competências',
-    also: 'Também usadas em projetos',
+    groups: {
+      languages: 'Linguagens',
+      web: 'Web e back-end',
+      databases: 'Bases de dados',
+      tools: 'Ferramentas e infraestrutura',
+    },
     soft: 'Forma de trabalhar',
     softItems: ['Trabalho em equipa', 'Resolução de problemas', 'Agilidade', 'Inglês'],
   },
@@ -76,44 +81,44 @@ export default {
   },
   projects: {
     title: 'Projetos',
-    intro:
-      'A maioria foi feita em equipa durante a licenciatura. Cada um tem ligação para o repositório.',
+    intro: 'A maioria foi feita em equipa durante a licenciatura.',
     github: 'Ver no GitHub',
     inProgress: 'Em curso',
     items: {
       'music-depot': {
-        meta: 'Projeto individual · PAP',
+        meta: 'Projeto individual · PAP · out. 2023 – mai. 2024',
         summary:
-          'Plataforma de e-commerce full-stack de discos de vinil, desenvolvida como a minha PAP (Prova de Aptidão Profissional), com pagamentos online através de Stripe e PayPal.',
+          'Plataforma de e-commerce full-stack para uma loja de discos de vinil, desenvolvida como a minha PAP. Loja para clientes com autenticação de dois fatores, catálogo com filtros, carrinho e histórico de encomendas, e back office por perfis para stock, encomendas e produtos. Pagamentos com Stripe e PayPal e base de dados MySQL relacional com interações em AJAX.',
       },
       eigenfaces: {
-        meta: 'Projeto em equipa · ISEP',
+        meta: 'Projeto em equipa · dez. 2024 – jan. 2025',
         summary:
-          'Implementação em Java do algoritmo Eigenfaces para reconstrução e reconhecimento facial. A minha parte: o pipeline PCA manual, a identificação da imagem mais semelhante (distância euclidiana) e a geração de imagens sintéticas.',
+          'Implementação em Java do algoritmo Eigenfaces para reconstrução e reconhecimento facial, com a biblioteca Apache Commons Math. A minha parte: o pipeline PCA manual, a identificação da imagem mais semelhante (distância euclidiana) e a geração de imagens sintéticas. Funciona em modo interativo e por linha de comandos, com testes unitários a validar as operações matriciais.',
       },
       'all-aboard': {
-        meta: 'Projeto em equipa · ISEP',
+        meta: 'Projeto em equipa · mar. – jun. 2025',
         summary:
-          'Jogo de simulação de gestão ferroviária em diferentes épocas históricas, com papéis de Editor e Jogador. A rede é modelada como um grafo (Dijkstra), com interface em JavaFX, gráficos em Python, documentação UML e manual de utilizador.',
+          'Jogo de simulação de gestão ferroviária em diferentes épocas históricas, em que as locomotivas, os edifícios e as taxas de produção disponíveis mudam com o ano do cenário. Os Editores criam mapas, cidades e cenários; os Jogadores constroem estações, compram locomotivas e atribuem comboios a rotas para entregar carga. Java com interface JavaFX e menu de editor na consola. A rede é modelada como um grafo, com Dijkstra para calcular rotas, gráficos em Python, documentação UML e manual de utilizador completo.',
       },
       'logistics-on-rails': {
         meta: 'Projeto em equipa · out. 2025 – jan. 2026',
         summary:
-          'Sistema integrado de tráfego ferroviário e logística de armazém com arquitetura DDD e Agile/Scrum. Algoritmos em Java para gestão de stock FEFO/FIFO e otimização de rotas de picking, índices espaciais (árvores 2D e grafos) para a rede ferroviária, e C++/Assembly num Arduino para ler sensores de temperatura e humidade e controlar sinalização luminosa.',
+          'Sistema integrado de gestão de tráfego ferroviário e logística de armazém, com arquitetura DDD e Agile/Scrum. Algoritmos em Java para gestão de stock FEFO/FIFO e otimização de rotas de picking, base de dados Oracle modelada em Visual Paradigm e índices espaciais (árvores 2D e grafos) para análise da rede ferroviária. C++/Assembly num Arduino lê sensores de temperatura e humidade e controla sinalização luminosa. Documentado em UML.',
       },
       'campus-network': {
-        meta: 'Projeto em equipa · ISEP',
-        summary: 'Desenho e configuração da infraestrutura de rede de um campus aeroportuário.',
+        meta: 'Projeto em equipa · fev. – mai. 2026',
+        summary:
+          'Desenho e simulação de uma rede de campus com vários edifícios. Cablagem estruturada com backbones de campus e de edifício e ligações redundantes, simulada em Cisco Packet Tracer nas camadas 2 e 3: planeamento de VLANs com VTP, endereçamento IPv4 e subnetting, OSPF multi-área, telefonia VoIP com reencaminhamento de chamadas por prefixo, DNS hierárquico, DHCP, NAT estático e ACLs.',
       },
       aisafe: {
-        meta: 'Projeto em equipa · ISEP',
+        meta: 'Projeto em equipa · mar. – jun. 2026',
         summary:
-          'Sistema de gestão de companhia aérea desenvolvido com Scrum: registo e simulação de planos de voo numa arquitetura em camadas em Java (Maven, DDD, Oracle SQL, CI com GitHub Actions) e um simulador de voo POSIX em C que evoluiu de processos, pipes e sinais para threads, memória partilhada e semáforos nomeados.',
+          'Sistema de gestão de companhia aérea que combina arquitetura de software e infraestrutura de rede. Arquitetura DDD em camadas num projeto Maven multi-módulo, com persistência JPA numa base de dados Oracle. Gestão de planos de voo em Java, incluindo uma DSL baseada em ANTLR4 com importadores TXT, JSON e XML. Um simulador de voo POSIX em C cujo modelo de concorrência evoluiu de processos, pipes e sinais para threads, memória partilhada, mutexes e semáforos nomeados. Uma aplicação cliente-servidor TCP com autenticação por perfis e registo por UDP, e um pipeline de CI com GitHub Actions. Documentado em UML.',
       },
       laprizza: {
-        meta: 'Projeto em equipa · 2026/27',
+        meta: 'Projeto em equipa · set. 2026 – presente',
         summary:
-          'Sistema web modular para um restaurante de pizzas, desenvolvido este semestre em várias unidades curriculares: back-end em Node.js com API REST, uma componente de IA em Prolog e administração de sistemas em máquinas virtuais.',
+          'Sistema de informação para um restaurante de pizzas. API REST em Node.js com MongoDB numa arquitetura DDD em camadas e cache Redis opcional, com autenticação local e Google OAuth e controlo de acessos por perfis. Aplicação React de página única com uma cozinha 3D interativa em Three.js para montar pizzas e visualizar a preparação. Módulo de IA em Prolog para lista de materiais, necessidades de stock e escalonamento da montagem e confeção das pizzas. Máquinas virtuais Debian com deploy e rollback automáticos, acesso SSH por chaves, backups e plano de recuperação de desastres.',
       },
     },
   },

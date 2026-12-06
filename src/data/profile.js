@@ -8,17 +8,26 @@ export const profile = {
 
 export const mainSkills = ['Java', 'C', 'MySQL', 'Git', 'GitHub']
 
-export const otherSkills = [
-  'Maven',
-  'DDD',
-  'Oracle SQL',
-  'PHP',
-  'JavaScript',
-  'JavaFX',
-  'C++',
-  'Assembly',
-  'Node.js',
-  'Prolog',
-  'Python',
-  'UML',
+/** Grouped skills. Group labels live in src/i18n/locales/*.js under `skills.groups[id]`. */
+export const skillGroups = [
+  {
+    id: 'languages',
+    items: ['Java', 'C', 'C++', 'JavaScript', 'PHP', 'Python', 'Prolog', 'Assembly RISC-V'],
+  },
+  { id: 'web', items: ['React', 'Three.js', 'Node.js', 'JavaFX', 'REST API'] },
+  { id: 'databases', items: ['MySQL', 'Oracle SQL', 'MongoDB', 'Redis'] },
+  {
+    id: 'tools',
+    items: [
+      'Git',
+      'GitHub',
+      'GitHub Actions',
+      'Maven',
+      'JUnit',
+      'Linux',
+      'Debian',
+      'Cisco Packet Tracer',
+      'Arduino',
+    ],
+  },
 ]

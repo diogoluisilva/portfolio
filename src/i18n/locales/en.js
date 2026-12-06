@@ -47,7 +47,12 @@ export default {
   skills: {
     title: 'Skills',
     main: 'Main skills',
-    also: 'Also used in projects',
+    groups: {
+      languages: 'Languages',
+      web: 'Web & back-end',
+      databases: 'Databases',
+      tools: 'Tools & infrastructure',
+    },
     soft: 'Ways of working',
     softItems: ['Teamwork', 'Problem solving', 'Agile', 'English'],
   },
@@ -76,43 +81,44 @@ export default {
   },
   projects: {
     title: 'Projects',
-    intro: 'Most of these were built in teams during my degree. Each one links to its repository.',
+    intro: 'Most of these were built in teams during my degree.',
     github: 'View on GitHub',
     inProgress: 'In progress',
     items: {
       'music-depot': {
-        meta: 'Individual project · PAP',
+        meta: 'Individual project · PAP · Oct 2023 – May 2024',
         summary:
-          'Full-stack e-commerce platform for vinyl records, developed as my PAP (Professional Aptitude Test), with online payments through Stripe and PayPal.',
+          'Full-stack e-commerce platform for a vinyl record store, built as my PAP. Customer storefront with two-factor authentication, filtered catalogue, cart and order history, plus a role-based back office for stock, orders and products. Stripe and PayPal payments, and a relational MySQL database with AJAX interactions.',
       },
       eigenfaces: {
-        meta: 'Team project · ISEP',
+        meta: 'Team project · Dec 2024 – Jan 2025',
         summary:
-          'Java implementation of the Eigenfaces algorithm for face reconstruction and recognition. My part: the manual PCA pipeline, finding the most similar image (Euclidean distance) and generating synthetic images.',
+          'Java implementation of the Eigenfaces algorithm for facial reconstruction and recognition, built on the Apache Commons Math library. My part: the manual PCA pipeline, finding the most similar image (Euclidean distance) and generating synthetic images. Runs interactively or from the command line, with unit tests validating the matrix operations.',
       },
       'all-aboard': {
-        meta: 'Team project · ISEP',
+        meta: 'Team project · Mar – Jun 2025',
         summary:
-          'Railway management simulation game set in different historical eras, with Editor and Player roles. The network is modelled as a graph (Dijkstra), with a JavaFX interface, charts in Python, UML documentation and a user manual.',
+          'Railway management simulation game set across different historical periods, where the available locomotives, buildings and production rates change with the scenario’s year. Editors create maps, cities and scenarios; Players build stations, buy locomotives and assign trains to routes to deliver cargo. Java with a JavaFX interface and a console editor menu. The network is modelled as a graph, with Dijkstra computing routes, charts generated in Python, UML documentation and a full user manual.',
       },
       'logistics-on-rails': {
         meta: 'Team project · Oct 2025 – Jan 2026',
         summary:
-          'Integrated railway traffic and warehouse logistics system with a DDD architecture and Agile/Scrum. Java algorithms for FEFO/FIFO inventory and picking-route optimisation, 2D-tree and graph spatial indexes for the rail network, and C++/Assembly on an Arduino reading temperature and humidity sensors and controlling light signals.',
+          'Integrated system for railway traffic management and warehouse logistics, with a DDD architecture and Agile/Scrum. Java algorithms for FEFO/FIFO inventory management and picking-route optimisation, an Oracle database modelled in Visual Paradigm, and 2D-tree and graph spatial indexes for railway network analysis. C++/Assembly on an Arduino reads temperature and humidity sensors and controls light signals. Documented in UML.',
       },
       'campus-network': {
-        meta: 'Team project · ISEP',
-        summary: 'Design and configuration of the network infrastructure for an airport campus.',
+        meta: 'Team project · Feb – May 2026',
+        summary:
+          'Design and simulation of a multi-building campus network. Structured cabling with campus and building backbones and redundant links, simulated in Cisco Packet Tracer at Layer 2 and Layer 3: VLAN planning with VTP, IPv4 addressing and subnetting, multi-area OSPF, VoIP telephony with prefix-based call forwarding, hierarchical DNS, DHCP, static NAT and ACLs.',
       },
       aisafe: {
-        meta: 'Team project · ISEP',
+        meta: 'Team project · Mar – Jun 2026',
         summary:
-          'Airline management system built with Scrum: flight plan registration and simulation on a layered Java architecture (Maven, DDD, Oracle SQL, GitHub Actions CI), plus a POSIX flight simulator in C that evolved from processes, pipes and signals to threads, shared memory and named semaphores.',
+          'Airline management system combining software architecture and network infrastructure. Layered DDD architecture in a multi-module Maven project, with JPA persistence on an Oracle database. Flight plan management in Java, including an ANTLR4-based DSL with TXT, JSON and XML importers. A POSIX flight simulator in C whose concurrency model evolved from processes, pipes and signals to threads, shared memory, mutexes and named semaphores. A TCP client-server application with role-based authentication and UDP logging, plus a GitHub Actions CI pipeline. Documented in UML.',
       },
       laprizza: {
-        meta: 'Team project · 2026/27',
+        meta: 'Team project · Sep 2026 – present',
         summary:
-          'Modular web-based system for a pizza restaurant, developed this semester across several course units: a Node.js back-end with a REST API, an AI component in Prolog and systems administration on virtual machines.',
+          'Information system for a pizza restaurant. REST API in Node.js with MongoDB on a layered DDD architecture and optional Redis caching, with local and Google OAuth authentication and role-based access control. React single-page application with an interactive 3D kitchen scene in Three.js for pizza building and food preparation. AI module in Prolog for bill of materials, stock requirements and scheduling of pizza assembly and cooking. Debian virtual machines with automated deployment and rollback, key-based SSH access, backups and a disaster recovery plan.',
       },
     },
   },

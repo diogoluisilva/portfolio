@@ -13,3 +13,16 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
+
+.grid {
+  display: grid;
+  grid-template-columns: 100%;
+  gap: 2rem;
+}
+
+@media (min-width: 48em) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 4%;
+  }
+}
