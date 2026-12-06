@@ -1,0 +1,109 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: 18% 14%;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.7;
+  mask-image: linear-gradient(180deg, #000 55%, transparent);
+}
+
+.content {
+  position: relative;
+}
+
+.eyebrow {
+  color: var(--color-accent-text);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.name {
+  margin-top: 0.75rem;
+  font-size: 2.75rem;
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.status {
+  margin-top: 1.25rem;
+}
+
+.lead {
+  max-width: 38rem;
+  margin-top: 1.5rem;
+  color: var(--color-text-soft);
+  font-size: var(--fs-lg);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--color-accent);
+  background: rgb(255 255 255 / 3%);
+}
+
+.stat dt {
+  color: var(--color-muted);
+  font-size: var(--fs-sm);
+}
+
+.stat dd {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+@media (min-width: 30em) {
+  .actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+@media (min-width: 48em) {
+  .hero {
+    padding-block: 10% 8%;
+  }
+
+  .name {
+    font-size: 4rem;
+  }
+
+  .stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 70em) {
+  .hero {
+    padding-block: 8% 6%;
+  }
+
+  .name {
+    font-size: 5rem;
+  }
+}

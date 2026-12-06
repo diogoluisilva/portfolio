@@ -1,0 +1,11 @@
+.letters {
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 6;
+  stroke-linejoin: miter;
+  stroke-linecap: square;
+}
+
+.node {
+  fill: var(--color-accent);
+}

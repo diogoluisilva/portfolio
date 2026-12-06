@@ -1,0 +1,10 @@
+.badge {
+  display: inline-grid;
+  place-items: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 0.3rem;
+  background: var(--color-text);
+  color: var(--color-bg);
+  font: 700 0.75rem/1 var(--font-sans);
+}

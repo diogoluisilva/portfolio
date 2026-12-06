@@ -1,0 +1,67 @@
+/*
+  Design tokens. Layout uses percentages for widths and rem/em for everything else,
+  so the page scales with the viewport and with the user's font-size setting.
+
+  Breakpoints (mobile-first, used in every module):
+    30em  (~480px)  small phones and up
+    48em  (~768px)  tablets and up
+    56em  (~896px)  desktop navigation
+    70em  (~1120px) large desktop
+*/
+:root {
+  /* colour */
+  --color-bg: #0a0a0c;
+  --color-surface: #131316;
+  --color-surface-2: #0f0f12;
+  --color-line: rgb(255 255 255 / 10%);
+  --color-line-strong: rgb(255 255 255 / 20%);
+  --color-text: #f2f2f4;
+  --color-text-soft: #d3d3d8;
+  --color-muted: #a3a3ab;
+  --color-accent: #e01e2b;
+  --color-accent-hover: #f02a38;
+  --color-accent-text: #ff5a64;
+  --color-accent-soft: rgb(224 30 43 / 14%);
+
+  /* typography */
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, sfmono-regular, menlo, consolas, monospace;
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.25rem;
+
+  /* spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  /* shape */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 62.5rem;
+
+  /* layout */
+  --header-height: 4rem;
+  --content-width: 90%;
+  --content-max: 70rem;
+  --section-padding: 14%;
+}
+
+@media (min-width: 48em) {
+  :root {
+    --section-padding: 8%;
+  }
+}
+
+@media (min-width: 70em) {
+  :root {
+    --section-padding: 6%;
+  }
+}

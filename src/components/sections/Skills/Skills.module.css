@@ -1,0 +1,15 @@
+.groups {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.label {
+  margin-bottom: 0.9rem;
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
